@@ -4,44 +4,119 @@
 
 <sub>壁纸出处：<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2105666313">Wallpaper Engine 创意工坊</a></sub>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=720&lines=404zero+%2F+LanXiYaa;DSH+plugins+%C2%B7+Chrome+extensions+%C2%B7+Windows+tools;Turning+everyday+needs+into+open-source+tools" alt="Typing SVG" />
-
-**404zero** · 把日常小需求做成开源工具：DSH 插件、Chrome 扩展和 Windows 桌面应用。
-
 </div>
 
-## 🔭 Focus
+<h2>👋 Hello，我是 404zero！</h2>
 
-- **DSH 插件**：给 DeepSeek Harness 写插件，比如「一键更新」——自动检查所有可升级的插件，点一次就把兼容的新版全部装上。
-- **Windows 桌面工具**：存储卡备份 CardVault、桌面天气 WeatherBeacon、右键菜单切换 win10-right-click，都是日常用得上的小工具。
-- **浏览器扩展**：用原生 JavaScript 写 Chrome 扩展——随页汇率会识别网页文字里的金额，在原价旁直接显示换算后的参考价。
-- **开源协作**：项目源码全部公开，欢迎来 issue 提 bug / 想法，也欢迎 PR。
+<p><em>把日常小需求做成开源工具：DSH 插件、Chrome 扩展和 Windows 桌面应用。</em></p>
 
-## 🧩 Featured Projects
+[![GitHub followers](https://img.shields.io/github/followers/LanXiYaa?label=Follow&style=social)](https://github.com/LanXiYaa) [![Bilibili](https://img.shields.io/badge/Bilibili-404zero%E5%91%80-FB7299?style=flat-square)](https://space.bilibili.com/1890708787) [![Steam](https://img.shields.io/badge/Steam-404zero-2DA3E0?style=flat-square)](https://steamcommunity.com/profiles/76561199186542923/) [![Website](https://img.shields.io/badge/Website-lanxiyaa.github.io-46a2f1?style=flat-square)](https://lanxiyaa.github.io) ![Update README Stats](https://github.com/LanXiYaa/LanXiYaa/actions/workflows/update-stats.yml/badge.svg)
+
+### 🧩 Featured Projects
 
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
 | [dsh_update_all_plugins](https://github.com/LanXiYaa/dsh_update_all_plugins) | DSH 插件页的「一键更新」标签页：自动检查所有可升级插件，一次装上全部兼容的新版 | DSH · JavaScript |
+| [gsedu-auto-upload](https://github.com/LanXiYaa/gsedu-auto-upload) | 综合素质评价系统辅助上传工具：Tkinter 图形界面 + Playwright 自动抓参 + AI 智能分析，勾选后批量上传 | Python · Tkinter · Playwright |
 | [exchangeRater](https://github.com/LanXiYaa/exchangeRater) | 随页汇率：识别网页文字中的金额，在原价旁显示换算后的参考金额 | JavaScript · Manifest V3 |
 | [CardVault](https://github.com/LanXiYaa/CardVault) | Windows 存储卡备份工具：多线程复制、SHA-256 / MD5 校验，支持暂停恢复和失败重试 | Python · PySide6 |
 | [WeatherBeacon](https://github.com/LanXiYaa/WeatherBeacon) | Windows 桌面天气小组件：当前天气、小时预报和五日预报装进一张玻璃质感卡片 | C# · .NET |
 | [win10-right-click](https://github.com/LanXiYaa/win10-right-click) | 在 Windows 10 / 11 的右键菜单样式之间一键切换 | Python · Windows |
-| [Resident-Identity-Card-Validator](https://github.com/LanXiYaa/Resident-Identity-Card-Validator) | 18 位身份证号码验证与信息提取：地区、出生日期、性别、校验码，支持批量验证 | Python · Windows |
 
-## 🌱 Open Source
+还有更多小工具在 [仓库列表](https://github.com/LanXiYaa?tab=repositories) 里。
 
-- **[awesome-dsh-plugin#26851](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/26851)** — 把 [dsh_update_all_plugins](https://github.com/LanXiYaa/dsh_update_all_plugins) 收录进 DSH 插件精选列表（review 中）
-- 也给用过的开源项目提过 issue 建议，比如 [SaltPlayer](https://github.com/Moriafly/SaltPlayerSource/issues/2330) 的歌曲语言分类、[PCL-CE](https://github.com/PCL-Community/PCL-CE/issues/2085) 的 PowerShell 脚本导出
+### 🧑‍💻 A little more about me...
 
-有 bug 或想法，欢迎直接来仓库开 issue。
-
-## 🛠 Tech Stack
+```javascript
+const lanxi = {
+  name: "404zero",
+  alias: "LanXiYaa",
+  languages: ["Python", "JavaScript", "C#", "HTML", "CSS"],
+  askMeAbout: [
+    "DeepSeek Harness plugins",
+    "Chrome extensions",
+    "Windows desktop tools",
+    "open-source collaboration"
+  ],
+  technologies: {
+    dsh: ["DSH plugins", "JavaScript"],
+    desktop: ["Python", "PySide6", "Tkinter", "C#", ".NET"],
+    browser: ["Chrome Extension", "Manifest V3", "Vanilla JavaScript"],
+    automation: ["Playwright", "GitHub Actions"],
+    tooling: ["PowerShell", "PyInstaller"]
+  },
+  currentFocus: "把日常小需求做成开源工具，让它们一键可用",
+  funFact: "ID 里的 404 不是找不到，只是还在写 README"
+};
+```
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=javascript,python,cs,dotnet,html,css,qt,powershell,git,githubactions,windows&perline=11" alt="Tech stack" />
 </p>
 
 **桌面**：PySide6 · .NET　**扩展**：Chrome Extension · 原生 JavaScript　**DSH**：插件 Bundle
+
+### 🌱 Open Source
+
+- **[awesome-dsh-plugin#26851](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/26851)** — 把 [dsh_update_all_plugins](https://github.com/LanXiYaa/dsh_update_all_plugins) 收录进 DSH 插件精选列表（review 中）
+- 也给用过的开源项目提过 issue 建议，比如 [SaltPlayer](https://github.com/Moriafly/SaltPlayerSource/issues/2330) 的歌曲语言分类、[PCL-CE](https://github.com/PCL-Community/PCL-CE/issues/2085) 的 PowerShell 脚本导出
+
+有 bug、想法，或者想一起做点什么？欢迎来 [Issues](https://github.com/LanXiYaa/LanXiYaa/issues) 提一声，也欢迎直接开 PR。😊
+
+---
+
+<!--START_SECTION:stats-->
+![Contributions](https://img.shields.io/badge/Contributions-42-blue?style=flat) ![Public Repos](https://img.shields.io/badge/Public%20Repos-15-blue?style=flat) ![Stars Earned](https://img.shields.io/badge/Stars%20Earned-5-blue?style=flat) ![Followers](https://img.shields.io/badge/Followers-1-blue?style=flat)
+
+**🐱 My GitHub Data**
+
+> 📦 83.6 MB used in GitHub's Storage
+>
+> 🏆 42 Contributions in 2026
+>
+> 🧾 24 Commits in the last 12 months
+>
+> 📜 15 Public Repositories (11 original)
+>
+> ⭐ 5 Stars Earned
+>
+> 👥 1 Follower · 7 Following
+>
+> 🌱 1 Pull Request · 12 Issues opened
+
+**🌆 I'm an Evening Person** · UTC+8
+
+```text
+🌞 Morning   3 commits  ███░░░░░░░░░░░░░░░░░░░░░░  12.50 %
+☀️ Daytime   3 commits  ███░░░░░░░░░░░░░░░░░░░░░░  12.50 %
+🌆 Evening  14 commits  ███████████████░░░░░░░░░░  58.33 %
+🌙 Night     4 commits  ████░░░░░░░░░░░░░░░░░░░░░  16.67 %
+```
+
+**📅 I'm Most Productive on Saturday**
+
+```text
+Monday     0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
+Tuesday    0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
+Wednesday  0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
+Thursday   0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
+Friday     3 commits  ███░░░░░░░░░░░░░░░░░░░░░░  12.50 %
+Saturday  16 commits  █████████████████░░░░░░░░  66.67 %
+Sunday     5 commits  █████░░░░░░░░░░░░░░░░░░░░  20.83 %
+```
+
+**💻 I Mostly Code in Python**
+
+```text
+Python        556.5 kB  ██████████████░░░░░░░░░░░  54.80 %
+C#            222.6 kB  █████░░░░░░░░░░░░░░░░░░░░  21.91 %
+JavaScript    132.7 kB  ███░░░░░░░░░░░░░░░░░░░░░░  13.07 %
+Inno Setup     27.9 kB  █░░░░░░░░░░░░░░░░░░░░░░░░   2.75 %
+HTML           24.4 kB  █░░░░░░░░░░░░░░░░░░░░░░░░   2.40 %
+```
+
+_Last updated on 2026-12-27 04:12 UTC_
+<!--END_SECTION:stats-->
 
 ## 🐍 Contributions
 
