@@ -66,23 +66,23 @@ const lanxi = {
 ---
 
 <!--START_SECTION:stats-->
-![Contributions](https://img.shields.io/badge/Contributions-43-blue?style=flat) ![Public Repos](https://img.shields.io/badge/Public%20Repos-15-blue?style=flat) ![Stars Earned](https://img.shields.io/badge/Stars%20Earned-5-blue?style=flat) ![Followers](https://img.shields.io/badge/Followers-1-blue?style=flat)
+![Contributions](https://img.shields.io/badge/Contributions-2-blue?style=flat) ![Public Repos](https://img.shields.io/badge/Public%20Repos-16-blue?style=flat) ![Stars Earned](https://img.shields.io/badge/Stars%20Earned-5-blue?style=flat) ![Followers](https://img.shields.io/badge/Followers-1-blue?style=flat)
 
 **🐱 My GitHub Data**
 
 > 📦 83.7 MB used in GitHub's Storage
 >
-> 🏆 43 Contributions in 2026
+> 🏆 2 Contributions in 2027
 >
 > 🧾 25 Commits in the last 12 months
 >
-> 📜 15 Public Repositories (11 original)
+> 📜 16 Public Repositories (11 original)
 >
 > ⭐ 5 Stars Earned
 >
 > 👥 1 Follower · 7 Following
 >
-> 🌱 1 Pull Request · 12 Issues opened
+> 🌱 2 Pull Requests · 12 Issues opened
 
 **🌆 I'm an Evening Person** · UTC+8
 
@@ -115,7 +115,7 @@ Inno Setup     27.9 kB  █░░░░░░░░░░░░░░░░░�
 HTML           24.4 kB  █░░░░░░░░░░░░░░░░░░░░░░░░   2.38 %
 ```
 
-_Last updated on 2026-12-31 06:57 UTC_
+_Last updated on 2027-01-01 07:21 UTC_
 <!--END_SECTION:stats-->
 
 ## 🐍 Contributions
