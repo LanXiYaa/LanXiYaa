@@ -66,17 +66,17 @@ const lanxi = {
 ---
 
 <!--START_SECTION:stats-->
-![Contributions](https://img.shields.io/badge/Contributions-2-blue?style=flat) ![Public Repos](https://img.shields.io/badge/Public%20Repos-16-blue?style=flat) ![Stars Earned](https://img.shields.io/badge/Stars%20Earned-5-blue?style=flat) ![Followers](https://img.shields.io/badge/Followers-1-blue?style=flat)
+![Contributions](https://img.shields.io/badge/Contributions-11-blue?style=flat) ![Public Repos](https://img.shields.io/badge/Public%20Repos-19-blue?style=flat) ![Stars Earned](https://img.shields.io/badge/Stars%20Earned-5-blue?style=flat) ![Followers](https://img.shields.io/badge/Followers-1-blue?style=flat)
 
 **🐱 My GitHub Data**
 
-> 📦 83.7 MB used in GitHub's Storage
+> 📦 84.1 MB used in GitHub's Storage
 >
-> 🏆 2 Contributions in 2027
+> 🏆 11 Contributions in 2027
 >
-> 🧾 25 Commits in the last 12 months
+> 🧾 27 Commits in the last 12 months
 >
-> 📜 16 Public Repositories (11 original)
+> 📜 19 Public Repositories (14 original)
 >
 > ⭐ 5 Stars Earned
 >
@@ -87,10 +87,10 @@ const lanxi = {
 **🌆 I'm an Evening Person** · UTC+8
 
 ```text
-🌞 Morning   3 commits  ███░░░░░░░░░░░░░░░░░░░░░░  12.00 %
-☀️ Daytime   4 commits  ████░░░░░░░░░░░░░░░░░░░░░  16.00 %
-🌆 Evening  14 commits  ██████████████░░░░░░░░░░░  56.00 %
-🌙 Night     4 commits  ████░░░░░░░░░░░░░░░░░░░░░  16.00 %
+🌞 Morning   3 commits  ███░░░░░░░░░░░░░░░░░░░░░░  11.11 %
+☀️ Daytime   4 commits  ████░░░░░░░░░░░░░░░░░░░░░  14.81 %
+🌆 Evening  16 commits  ███████████████░░░░░░░░░░  59.26 %
+🌙 Night     4 commits  ████░░░░░░░░░░░░░░░░░░░░░  14.81 %
 ```
 
 **📅 I'm Most Productive on Saturday**
@@ -100,22 +100,22 @@ Monday     0 commits  ░░░░░░░░░░░░░░░░░░░�
 Tuesday    0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 Wednesday  0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 Thursday   0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
-Friday     3 commits  ███░░░░░░░░░░░░░░░░░░░░░░  12.00 %
-Saturday  16 commits  ████████████████░░░░░░░░░  64.00 %
-Sunday     6 commits  ██████░░░░░░░░░░░░░░░░░░░  24.00 %
+Friday     5 commits  █████░░░░░░░░░░░░░░░░░░░░  18.52 %
+Saturday  16 commits  ███████████████░░░░░░░░░░  59.26 %
+Sunday     6 commits  ██████░░░░░░░░░░░░░░░░░░░  22.22 %
 ```
 
 **💻 I Mostly Code in Python**
 
 ```text
-Python        567.6 kB  ██████████████░░░░░░░░░░░  55.28 %
-C#            222.6 kB  █████░░░░░░░░░░░░░░░░░░░░  21.68 %
-JavaScript    132.7 kB  ███░░░░░░░░░░░░░░░░░░░░░░  12.93 %
-Inno Setup     27.9 kB  █░░░░░░░░░░░░░░░░░░░░░░░░   2.72 %
-HTML           24.4 kB  █░░░░░░░░░░░░░░░░░░░░░░░░   2.38 %
+Python        567.6 kB  ████████████░░░░░░░░░░░░░  48.80 %
+JavaScript    269.2 kB  ██████░░░░░░░░░░░░░░░░░░░  23.14 %
+C#            222.6 kB  █████░░░░░░░░░░░░░░░░░░░░  19.13 %
+Inno Setup     27.9 kB  █░░░░░░░░░░░░░░░░░░░░░░░░   2.40 %
+HTML           24.4 kB  █░░░░░░░░░░░░░░░░░░░░░░░░   2.10 %
 ```
 
-_Last updated on 2027-01-01 07:21 UTC_
+_Last updated on 2027-01-02 06:52 UTC_
 <!--END_SECTION:stats-->
 
 ## 🐍 Contributions
